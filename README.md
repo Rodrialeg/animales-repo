@@ -34,4 +34,4 @@ Aves es una clase de **animales** vertebrados <ins>homeotermos</ins> con los mie
 5. Sangre fría (ectotermos)
 
 ## INVERTEBRADOS
- No tienen${\color{red}\text{cráneo}}$
+ No tienen ${\color{red}\text{cráneo}}$
