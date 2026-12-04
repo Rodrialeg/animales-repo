@@ -16,7 +16,7 @@ Tienen craneo
 ### PECES
 
 |Especie       |Nombre                  |Tamaño  |
-|   ---        |   ---                  | ---    |
+|   ---        |   ---                  | :---:  |
 |Lubina        |Dicentrarchus labrax    | 36     |
 |Rodaballo     |Scophthalmus maximus    | 20     |
 |Merluza       |Merluccius merluccius   | 27     |
